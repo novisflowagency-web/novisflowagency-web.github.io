@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A free review for your business | Novis Flow</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B1410">
+<link rel="icon" type="image/png" href="https://novisflowagency.com/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0F0D;--muted:#4F5B54;--cream:#FBF5E6;--card:#FFFDF8;--line:#E8DCC0;--gold:#8A6100;--gold2:#F2C14E;--green:#0F7A55;--green2:#34D399;--dark:#0B1410}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;font-size:18px;line-height:1.6}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-0.015em;line-height:1.15;margin:0}
+p{margin:0}
+a:focus-visible,button:focus-visible{outline:3px solid var(--green2);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+header.top{background:var(--dark);color:#F4F7F5}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+.brand{white-space:nowrap;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:20px;color:#F4F7F5;text-decoration:none}
+.tag{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#A7B3AD}
+.hero{padding:56px 0 36px}
+.kicker{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.hero h1{font-size:clamp(32px,5vw,54px);max-width:18ch}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.lead{margin-top:18px;max-width:60ch;color:var(--muted);font-size:19px}
+.sec{padding:34px 0}
+.sec h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:10px}
+.sub{color:var(--muted);max-width:62ch;margin-bottom:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 28px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card h3{font-size:22px;margin-bottom:8px}
+.card .big{font-size:19px}
+.helper{background:var(--dark);color:#F4F7F5;border-radius:20px;padding:26px 28px;display:flex;gap:20px;align-items:flex-start}
+.helper .face{flex:0 0 auto;width:54px;height:54px;border-radius:16px;background:#1B2B22;display:flex;align-items:center;justify-content:center}
+.helper p{color:#D6E0DA}
+.helper strong{color:var(--gold2);font-weight:600}
+/* diagram */
+.flow{display:flex;align-items:stretch;gap:0;margin:8px 0 6px}
+.node{flex:1 1 0;min-width:0;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px 16px 20px;position:relative;display:flex;flex-direction:column;gap:8px}
+.node .num{width:34px;height:34px;border-radius:10px;background:#E9F6EF;color:var(--green);font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:17px;display:flex;align-items:center;justify-content:center}
+.node h3{font-size:18px;line-height:1.2}
+.node p{font-size:15.5px;color:var(--muted);line-height:1.5}
+.node.start{border-color:var(--green);background:#F2FBF6}
+.node.start .num{background:var(--green);color:#fff}
+.node.end{background:var(--dark);border-color:var(--dark);color:#F4F7F5}
+.node.end .num{background:var(--green2);color:#04130C}
+.node.end p{color:#C9D6CF}
+.arrow{flex:0 0 34px;display:flex;align-items:center;justify-content:center;color:var(--gold)}
+.arrow svg{width:26px;height:26px}
+.badge{position:absolute;top:-12px;right:14px;background:var(--gold2);color:#3B2A00;font-size:12px;font-weight:600;letter-spacing:.04em;padding:3px 10px;border-radius:999px}
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.res .tick{width:34px;height:34px;border-radius:50%;background:#E9F6EF;color:var(--green);display:flex;align-items:center;justify-content:center;margin-bottom:12px;font-weight:700}
+.res h3{font-size:20px}
+.res p{font-size:16.5px;color:var(--muted);margin-top:6px}
+.cta{background:var(--dark);color:#F4F7F5;border-radius:24px;padding:34px 32px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta h2{color:#F4F7F5;font-size:clamp(24px,3vw,32px);margin:0 0 8px}
+.cta p{color:#C9D6CF;max-width:52ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:17px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn.gold{background:linear-gradient(135deg,#F7D26B,#E6A92B);color:#04130C}
+.btn.ghost{background:transparent;color:#F4F7F5;border:1.5px solid #3A4A42}
+.diy{margin-top:20px;font-size:16.5px;color:var(--muted)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.chip{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:15px;font-weight:600}
+footer{padding:30px 0 44px;color:var(--muted);font-size:15px}
+.state{padding:90px 0;text-align:center}
+.state h1{font-size:34px;margin-bottom:14px}
+.hide{display:none!important}
+@media (max-width:860px){
+ body{font-size:17px}
+ .wrap{padding:0 20px}
+ .two,.results{grid-template-columns:1fr}
+ .flow{flex-direction:column}
+ .arrow{flex:0 0 34px;transform:rotate(90deg);width:100%;height:34px}
+ .hero{padding:36px 0 22px}
+ .helper{flex-direction:column;gap:14px}
+ .cta{padding:28px 22px}
+ .btn{width:100%}
+ .btns{width:100%}
+}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{font-size:13.5px;background:#fff}
+ .noprint{display:none!important}
+ .sec{padding:16px 0;break-inside:avoid}
+ .hero{padding:22px 0 10px}
+ .card,.node,.helper,.cta{break-inside:avoid}
+ .flow{flex-direction:column}
+ .arrow{height:22px;transform:rotate(90deg);width:100%;flex:0 0 22px}
+ .arrow svg{width:20px;height:20px}
+ .wrap{max-width:none;padding:0 18px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="https://novisflowagency.com/">Novis Flow</a><span class="tag" id="tag">Free review</span></div></header>
+
+<main id="app">
+ <div class="wrap state" id="loading"><p>Getting your review ready...</p></div>
+</main>
+
+<script>
+// The guides live in the "Guides" tab of the outreach Google Sheet, published as CSV.
+// Add a row there and a new /guide.html?c=<slug> page exists straight away.
+var CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vT8LE9J--eNSfTYoC91gscRbc-CzChizWJVnCoG-QZ6f15zH4sqyVzk7dItPHlmFrudEdeq4gZwfr5P/pub?gid=339709271&single=true&output=csv";
+var CONTACT = "novisflowagency@gmail.com";
+
+function parseCSV(s){
+  var rows=[],r=[],c="",q=false,i,ch;
+  for(i=0;i<s.length;i++){ch=s[i];
+    if(q){ if(ch==='"'){ if(s[i+1]==='"'){c+='"';i++;} else q=false; } else c+=ch; }
+    else{ if(ch==='"')q=true; else if(ch===','){r.push(c);c="";}
+      else if(ch==='\n'){r.push(c);rows.push(r);r=[];c="";}
+      else if(ch!=='\r')c+=ch; }
+  }
+  if(c!==""||r.length){r.push(c);rows.push(r);}
+  return rows;
+}
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+function splitStep(s){var i=(s||"").indexOf("|");return i<0?{t:(s||"").trim(),d:""}:{t:s.slice(0,i).trim(),d:s.slice(i+1).trim()};}
+var ARROW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>';
+var FACE='<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="4"/><path d="M12 3v4M9 12h.01M15 12h.01M9.5 15.5c1.5 1 3.5 1 5 0"/></svg>';
+
+function notFound(msg){
+  var app=document.getElementById("app");app.textContent="";
+  var w=el("div","wrap state");
+  w.appendChild(el("h1",null,"We could not find this review"));
+  w.appendChild(el("p","lead",msg||"The link may have a typo. If you got it in an email from James, just reply to that email and we will send it again."));
+  app.appendChild(w);
+}
+
+function render(g){
+  var name=g.company, first=g.first_name||"";
+  document.title="A free review for "+name+" | Novis Flow";
+  document.getElementById("tag").textContent="Made for "+name;
+  var app=document.getElementById("app");app.textContent="";
+
+  // hero
+  var hero=el("section","hero");var w=el("div","wrap");
+  w.appendChild(el("span","kicker","A free review for "+name));
+  w.appendChild(el("h1",null,g.headline));
+  w.appendChild(el("p","lead",(first?"Hi "+first+". ":"")+"I looked at how "+name+" works and put together a short, plain-English idea you can use. There is nothing to buy here. It is just a way forward, drawn as a picture."));
+  hero.appendChild(w);app.appendChild(hero);
+
+  // noticed + right now
+  var s1=el("section","sec");var w1=el("div","wrap");
+  var two=el("div","two");
+  var a=el("div","card");a.appendChild(el("h3",null,"What I noticed about "+name));a.appendChild(el("p","big",g.noticed));
+  var b=el("div","card");b.appendChild(el("h3",null,"What this means day to day"));b.appendChild(el("p","big",g.now));
+  two.appendChild(a);two.appendChild(b);w1.appendChild(two);s1.appendChild(w1);app.appendChild(s1);
+
+  // helper analogy
+  var s2=el("section","sec");var w2=el("div","wrap");
+  var h=el("div","helper");var f=el("div","face");f.innerHTML=FACE;h.appendChild(f);
+  var ht=el("div");
+  var hp=el("p");
+  hp.appendChild(document.createTextNode("Think of it like a friendly helper standing at your door. When someone knocks, the helper says hello, writes down what they need, tells you about it, and reminds you to call back. "));
+  var st=el("strong",null,"Automation is that helper.");hp.appendChild(st);
+  hp.appendChild(document.createTextNode(" It lives on your computer and never takes a day off."));
+  ht.appendChild(hp);h.appendChild(ht);w2.appendChild(h);s2.appendChild(w2);app.appendChild(s2);
+
+  // diagram
+  var s3=el("section","sec");var w3=el("div","wrap");
+  w3.appendChild(el("h2",null,"The picture: what happens, step by step"));
+  w3.appendChild(el("p","sub","Read it left to right (or top to bottom on a phone). Each box is one small job the helper does for "+name+"."));
+  var flow=el("div","flow");
+  var steps=[g.s1,g.s2,g.s3,g.s4,g.s5].map(splitStep).filter(function(x){return x.t;});
+  steps.forEach(function(st,i){
+    var cls="node"+(i===0?" start":(i===steps.length-1?" end":""));
+    var n=el("div",cls);
+    if(i===0)n.appendChild(el("span","badge","It starts here"));
+    if(i===steps.length-1)n.appendChild(el("span","badge","Last step"));
+    n.appendChild(el("div","num",String(i+1)));
+    n.appendChild(el("h3",null,st.t));
+    if(st.d)n.appendChild(el("p",null,st.d));
+    flow.appendChild(n);
+    if(i<steps.length-1){var ar=el("div","arrow");ar.innerHTML=ARROW;flow.appendChild(ar);}
+  });
+  w3.appendChild(flow);s3.appendChild(w3);app.appendChild(s3);
+
+  // results
+  var s4=el("section","sec");var w4=el("div","wrap");
+  w4.appendChild(el("h2",null,"What changes for "+name));
+  w4.appendChild(el("p","sub","Small jobs done on their own add up to real time and fewer missed customers."));
+  var grid=el("div","results");
+  [g.r1,g.r2,g.r3].map(splitStep).filter(function(x){return x.t;}).forEach(function(r){
+    var c=el("div","card res");var t=el("div","tick","✓");c.appendChild(t);
+    c.appendChild(el("h3",null,r.t));if(r.d)c.appendChild(el("p",null,r.d));grid.appendChild(c);
+  });
+  w4.appendChild(grid);
+  var diy=el("p","diy","You can build this yourself, and many owners do. These tools have free plans and are enough to start:");
+  w4.appendChild(diy);
+  var tools=el("div","tools");["Your website form or Google Forms","Google Sheets","Make.com","Gmail"].forEach(function(t){tools.appendChild(el("span","chip",t));});
+  w4.appendChild(tools);
+  s4.appendChild(w4);app.appendChild(s4);
+
+  // cta
+  var s5=el("section","sec noprint");var w5=el("div","wrap");
+  var cta=el("div","cta");var ct=el("div");
+  ct.appendChild(el("h2",null,"Want a hand setting it up?"));
+  ct.appendChild(el("p",null,"If you would like, reply to my email and I will look at this with you for free. If you would rather do it yourself, keep the page. Either is fine."));
+  cta.appendChild(ct);
+  var bt=el("div","btns");
+  var m=el("a","btn gold","Reply to James");m.href="mailto:"+CONTACT+"?subject="+encodeURIComponent("Re: the review for "+name);bt.appendChild(m);
+  var p=el("button","btn ghost","Save as PDF");p.type="button";p.onclick=function(){window.print();};bt.appendChild(p);
+  cta.appendChild(bt);w5.appendChild(cta);s5.appendChild(w5);app.appendChild(s5);
+
+  // footer
+  var ft=el("footer");var wf=el("div","wrap");
+  wf.appendChild(el("p",null,"Made for "+name+" by James Olakunle, Novis Flow, Lagos, Nigeria. novisflowagency.com"));
+  ft.appendChild(wf);app.appendChild(ft);
+}
+
+(function(){
+  var slug=(new URLSearchParams(location.search).get("c")||"").toLowerCase().trim();
+  if(!slug){notFound();return;}
+  if(CSV_URL.indexOf("__")===0){notFound("This page is not connected yet.");return;}
+  fetch(CSV_URL,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(t){
+    var rows=parseCSV(t);var head=rows[0].map(function(h){return h.trim().toLowerCase();});
+    var found=null;
+    for(var i=1;i<rows.length&&!found;i++){
+      var o={};head.forEach(function(h,j){o[h]=(rows[i][j]||"").trim();});
+      if((o.slug||"").toLowerCase()===slug&&o.company&&o.headline)found=o;
+    }
+    if(found)render(found);else notFound();
+  }).catch(function(){notFound("Something went wrong loading this page. Please try again in a minute.");});
+})();
+</script>
+</body>
+</html>
